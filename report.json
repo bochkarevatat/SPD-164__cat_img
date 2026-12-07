@@ -1,0 +1,92 @@
+[
+  {
+    "cat_id": "0270ee2e-f2fd-4522-8fef-2d5ee231d187",
+    "local_file": "SPD-164__cat_img/black.0.jpg",
+    "remote_path": "/SPD-164__cat_img/black.0.jpg",
+    "size_bytes": 416149,
+    "size_kb": 406.4,
+    "uploaded": true,
+    "http_status": 201
+  },
+  {
+    "cat_id": "04eEQhDfAL8l5nt3",
+    "local_file": "SPD-164__cat_img/black.1.jpg",
+    "remote_path": "/SPD-164__cat_img/black.1.jpg",
+    "size_bytes": 76304,
+    "size_kb": 74.52,
+    "uploaded": true,
+    "http_status": 201
+  },
+  {
+    "cat_id": "04JKpXOI73d0M2np",
+    "local_file": "SPD-164__cat_img/black.2.jpg",
+    "remote_path": "/SPD-164__cat_img/black.2.jpg",
+    "size_bytes": 180859,
+    "size_kb": 176.62,
+    "uploaded": true,
+    "http_status": 201
+  },
+  {
+    "cat_id": "05Xd4JtN14983pns",
+    "local_file": "SPD-164__cat_img/black.3.jpg",
+    "remote_path": "/SPD-164__cat_img/black.3.jpg",
+    "size_bytes": 211221,
+    "size_kb": 206.27,
+    "uploaded": true,
+    "http_status": 201
+  },
+  {
+    "cat_id": "0911ba6e-1f6f-4b63-b023-ba62c054761e",
+    "local_file": "SPD-164__cat_img/black.4.jpg",
+    "remote_path": "/SPD-164__cat_img/black.4.jpg",
+    "size_bytes": 1525207,
+    "size_kb": 1489.46,
+    "uploaded": true,
+    "http_status": 201
+  },
+  {
+    "cat_id": "09wFxpacQzvf9jfM",
+    "local_file": "SPD-164__cat_img/black.5.jpg",
+    "remote_path": "/SPD-164__cat_img/black.5.jpg",
+    "size_bytes": 47044,
+    "size_kb": 45.94,
+    "uploaded": true,
+    "http_status": 201
+  },
+  {
+    "cat_id": "0B2g7aTANObiqPJJ",
+    "local_file": "SPD-164__cat_img/black.6.jpg",
+    "remote_path": "/SPD-164__cat_img/black.6.jpg",
+    "size_bytes": 45288,
+    "size_kb": 44.23,
+    "uploaded": true,
+    "http_status": 201
+  },
+  {
+    "cat_id": "0BTTVEVWXNyOgXYd",
+    "local_file": "SPD-164__cat_img/black.7.jpg",
+    "remote_path": "/SPD-164__cat_img/black.7.jpg",
+    "size_bytes": 62469,
+    "size_kb": 61.0,
+    "uploaded": true,
+    "http_status": 201
+  },
+  {
+    "cat_id": "0C2bQ39x8kuhx31p",
+    "local_file": "SPD-164__cat_img/black.8.jpg",
+    "remote_path": "/SPD-164__cat_img/black.8.jpg",
+    "size_bytes": 30345,
+    "size_kb": 29.63,
+    "uploaded": true,
+    "http_status": 201
+  },
+  {
+    "cat_id": "0DVs2d6bIVIt3ehk",
+    "local_file": "SPD-164__cat_img/black.9.jpg",
+    "remote_path": "/SPD-164__cat_img/black.9.jpg",
+    "size_bytes": 655168,
+    "size_kb": 639.81,
+    "uploaded": true,
+    "http_status": 201
+  }
+]
